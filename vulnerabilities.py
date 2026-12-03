@@ -11,6 +11,7 @@ def prueba1():
         x = 10 / 0
     except ():
         print("Error capturado")
+    return x
  
 
 def prueba2():
