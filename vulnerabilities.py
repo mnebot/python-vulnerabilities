@@ -1,8 +1,10 @@
 
 def launch_pruebas_ruff_sonar():
-    prueba1()
+    x = prueba1()
     prueba2()
     prueba3(10)
+    
+    return x
 
 
 
