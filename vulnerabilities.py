@@ -60,3 +60,6 @@ def prueba3(x):
         print(14)
     if x > 15:
         print(15)
+    if x > 16:
+        print(16)
+        
