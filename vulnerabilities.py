@@ -1,19 +1,19 @@
 
 def launch_pruebas_ruff_sonar():
-    pruebaB029()
-    PruebaB023()
-    pruebaC901(10)
+    prueba1()
+    prueba2()
+    prueba3(10)
 
 
 
-def pruebaB029():
+def prueba1():
     try:
         x = 10 / 0
     except ():
         print("Error capturado")
  
 
-def PruebaB023():
+def prueba2():
     funciones = []
 
     for i in range(5):
@@ -26,7 +26,7 @@ def PruebaB023():
         funcion()
     
 
-def pruebaC901(x):
+def prueba3(x):
     if x > 1:
         print(1)
     if x > 2:
@@ -57,5 +57,3 @@ def pruebaC901(x):
         print(14)
     if x > 15:
         print(15)
-    if x > 16:
-        print(16)
